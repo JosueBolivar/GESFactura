@@ -1,0 +1,74 @@
+[
+  {
+    "ContainingType": "GESFactura.Controllers.FacturaController",
+    "Method": "BuscarFacturaPorComuna",
+    "RelativePath": "api/Factura/buscarFacturasPorComuna",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "factura",
+        "Type": "GESFactura.DTOs.FacturaPorComunaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GESFactura.Controllers.FacturaController",
+    "Method": "ListarCompradores",
+    "RelativePath": "api/Factura/listarCompradores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GESFactura.Controllers.FacturaController",
+    "Method": "ListarFacturas",
+    "RelativePath": "api/Factura/listarFacturas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GESFactura.Controllers.FacturaController",
+    "Method": "ListarFacturasAgrupadasComuna",
+    "RelativePath": "api/Factura/listarFacturasAgrupadasComuna",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GESFactura.Controllers.FacturaController",
+    "Method": "ObtenerCompradorTieneMasCompras",
+    "RelativePath": "api/Factura/obtenerCompradorTieneMasCompras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GESFactura.Controllers.FacturaController",
+    "Method": "ObtenerFacturasCompradorPorRut",
+    "RelativePath": "api/Factura/obtenerFacturasCompradorPorRut/{rutcomprador}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rutcomprador",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
